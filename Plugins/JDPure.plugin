@@ -1,8 +1,8 @@
 #!name=京东去广告与精简
 #!desc=v18：三个开关——首页顶栏保留「特价」（默认开）、保留「新品」（默认关）、「我的」页保留钱包（默认关），也可以在京东「我的 → 设置 → 去广告设置」里点；其余功能一直开着。商品页去「红包即将过期」黄条和分享键上的「领福利」；特价、新品点开直接是商品，新品页只留商品流；首页图标、搜索页热榜去掉；秒送页去「常点」、购物页去顶部图标和「下单返现」悬浮窗、外卖页去插播横幅（京东 App 秒送页另去横条 / 超级补贴，京东外卖 App 首页顶部保持原样），外卖「我的」去「每日赚钱」那排；我的页去「工具」气泡和秒送券；消息页「优惠」「互动」点进去是空的。京东和京东外卖 App 都生效。底栏「逛」是主程序写死的，去不掉。
 #!author=Hey-sayiwanna
-#!icon=https://github.com/Toperlock/Quantumult/raw/main/icon/Doraemon/Doraemon-1050.png
-#!tag=Surge去广告
+#!icon=https://raw.githubusercontent.com/Noahchina/Loon/main/icons/jd.png
+#!tag=转化为Loon插件
 #!date=2026-12-06
 #!version=18
 
