@@ -1,7 +1,7 @@
 #!name=PROXY_Custom
 #!desc=需要走代理的网站
 
-DOMAIN-SUFFIX,xinstore.org
+DOMAIN-SUFFIX,xinstore.pw
 DOMAIN-SUFFIX,vcards.metowolf.com
 DOMAIN-SUFFIX,kelee.one
 DOMAIN-SUFFIX,ddgksf2013.top
