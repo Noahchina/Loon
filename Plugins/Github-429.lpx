@@ -1,0 +1,8 @@
+#!name = 解决Github速率限制返回429
+#!desc = 出自https://raw.githubusercontent.com/PoetryU/Scientist/master/Loon/Plugin/gh429.plugin
+
+[Rewrite]
+^https://.*\.githubusercontent\.com\/ header-replace Accept-Language en-us
+
+[MITM]
+hostname = *.githubusercontent.com
