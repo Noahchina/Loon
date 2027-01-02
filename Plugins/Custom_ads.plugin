@@ -1,0 +1,16 @@
+#!name = 自定义复写去广告
+#!desc = 遇到广告自行抓包添加
+
+
+[Rewrite]
+# 钉钉工作台上方广告
+request if ${url} ~= /^https?:\/\/down-cdn\.dingtalk\.com\/ddmedia\//i then reject_img(200)
+
+# 酷我音乐的首页中间广告
+request if ${url} ~= /^https?:\/\/kwimg\d+\.kuwo\.cn\/star\//i then reject_img(200)
+
+# 精准拦截大众点评/美团这个特定的签到领金币入口图标
+request if ${url} ~= /^https?:\/\/img\.meituan\.net\/dpmobile(?:\/|$)/i then reject_img(200)
+
+[MITM]
+hostname = down-cdn.dingtalk.com,*.kuwo.cn,img.meituan.net
